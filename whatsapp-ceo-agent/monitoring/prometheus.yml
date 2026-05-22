@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'agent'
+    static_configs:
+      - targets: ['agent:8000']
+    metrics_path: '/metrics'
+
+  - job_name: 'bridge'
+    static_configs:
+      - targets: ['whatsapp-bridge:4000']
